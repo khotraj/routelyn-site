@@ -1,0 +1,24 @@
+{
+  "name": "routelyn-careers",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Routelyn — fictional US delivery-driver career site with deliberately planted SEO / GEO / AEO issues, used to benchmark Joveo's SEO-GEO-AEO tool.",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "content": "node scripts/build-content.mjs",
+    "seed": "node scripts/seed-content.mjs",
+    "registry": "node scripts/build-registry.mjs",
+    "check": "node scripts/crawl-check.mjs",
+    "dev": "node scripts/build-content.mjs && node --watch server.js",
+    "start": "node scripts/build-content.mjs && node server.js",
+    "build": "node scripts/build-content.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "express": "^4.21.2"
+  }
+}
